@@ -8,6 +8,7 @@
  * Crawls from robots.txt, sitemap.xml and the home page (same host only), checks every page for
  * status, redirects, title, description, canonical, robots meta, H1, structured data, image alt,
  * broken internal links and sitemap coverage, then runs Google PageSpeed (mobile) on key pages.
+ * AI visibility: which AI crawlers robots.txt and the edge let in, llms.txt, and the Organization JSON-LD.
  * Writes docs/seo/audits/YYYY-MM-DD.json and .md. Optional PAGESPEED_API_KEY raises the PSI quota.
  */
 import fs from 'node:fs';
@@ -69,6 +70,7 @@ const issues = [];
 const issue = (severity, url, code, detail = '') => issues.push({ severity, url, code, detail });
 
 // robots.txt + sitemap
+const robotsBlocked = []; // user agents with "Disallow: /", lowercase
 const robots = await get(`${BASE}/robots.txt`, 'follow');
 if (robots.status !== 200) issue('high', '/robots.txt', 'robots_missing', `status ${robots.status}`);
 else {
@@ -90,6 +92,7 @@ else {
       if (field.toLowerCase() === 'disallow' && value === '/') blocked.push(...agents);
     }
   }
+  robotsBlocked.push(...blocked);
   if (blocked.some((a) => a === '*' || a === 'googlebot' || a === 'bingbot')) issue('high', '/robots.txt', 'robots_blocks_all');
   if (!/^\s*sitemap:/im.test(robots.body)) issue('medium', '/robots.txt', 'robots_no_sitemap');
 }
@@ -234,6 +237,80 @@ if (home && !(home.jsonLd ?? []).some((t) => /Organization|SoftwareApplication|W
   issue('medium', '/', 'home_structured_data_missing', 'no Organization / SoftwareApplication / WebSite JSON-LD');
 }
 
+// AI visibility: can AI assistants read the site, and does it describe the brand clearly?
+// "answer" bots fetch pages live to answer a question (ChatGPT search, Perplexity, AI Overviews via
+// Googlebot); "training" bots collect data for future models. Blocking answer bots hides the site from
+// AI answers; blocking training bots is a trade-off the owner decides (Cloudflare's managed robots.txt).
+const AI_BOTS = [
+  { agent: 'Googlebot', kind: 'answer', use: 'Google Search and AI Overviews' },
+  { agent: 'Bingbot', kind: 'answer', use: 'Bing and Copilot' },
+  { agent: 'OAI-SearchBot', kind: 'answer', use: 'ChatGPT search results' },
+  { agent: 'ChatGPT-User', kind: 'answer', use: 'ChatGPT opening a page for a user' },
+  { agent: 'PerplexityBot', kind: 'answer', use: 'Perplexity answers' },
+  { agent: 'Perplexity-User', kind: 'answer', use: 'Perplexity opening a page for a user' },
+  { agent: 'Claude-SearchBot', kind: 'answer', use: 'Claude search' },
+  { agent: 'Claude-User', kind: 'answer', use: 'Claude opening a page for a user' },
+  { agent: 'GPTBot', kind: 'training', use: 'OpenAI model training' },
+  { agent: 'ClaudeBot', kind: 'training', use: 'Anthropic model training' },
+  { agent: 'Google-Extended', kind: 'training', use: 'Gemini training and grounding' },
+  { agent: 'Applebot-Extended', kind: 'training', use: 'Apple Intelligence training' },
+  { agent: 'CCBot', kind: 'training', use: 'Common Crawl (used by many models)' },
+  { agent: 'meta-externalagent', kind: 'training', use: 'Meta AI training' },
+];
+const ai = { bots: [], llmsTxt: null, organization: null };
+const wildcardBlocked = robotsBlocked.includes('*');
+for (const b of AI_BOTS) {
+  const blocked = robotsBlocked.includes(b.agent.toLowerCase()) || wildcardBlocked;
+  // A live fetch with the bot's name shows whether the edge (Cloudflare) turns it away. Cloudflare checks
+  // real bots by IP, so a 403 here can also mean "spoofed user agent refused": confirm in Cloudflare.
+  let live = null;
+  if (b.kind === 'answer') {
+    try {
+      const r = await fetch(`${BASE}/`, {
+        redirect: 'manual',
+        headers: { 'user-agent': `Mozilla/5.0 (compatible; ${b.agent}/1.0)` },
+        signal: AbortSignal.timeout(20000),
+      });
+      live = r.status;
+    } catch (error) {
+      live = `error: ${String(error.message || error).slice(0, 60)}`;
+    }
+  }
+  ai.bots.push({ ...b, robotsBlocked: blocked, live });
+  if (blocked && b.kind === 'answer') issue('high', '/robots.txt', 'ai_answer_bot_blocked', `${b.agent} (${b.use}) has Disallow: /`);
+  if (blocked && b.kind === 'training') issue('low', '/robots.txt', 'ai_training_bot_blocked', `${b.agent} (${b.use}): owner's choice in Cloudflare; a new brand gains from being learned`);
+  if (b.kind === 'answer' && typeof live === 'number' && live >= 400) {
+    issue('low', '/', 'ai_bot_refused_at_edge', `${b.agent} got HTTP ${live}; may be Cloudflare refusing a spoofed user agent, check its bot settings`);
+  }
+}
+const llms = await get(`${BASE}/llms.txt`, 'follow');
+ai.llmsTxt = { status: llms.status, type: llms.type ?? '', bytes: llms.body.length };
+if (llms.status !== 200 || !/text\/(plain|markdown)/.test(llms.type ?? '') || llms.body.length < 200) {
+  issue('low', '/llms.txt', 'llms_txt_missing', `status ${llms.status}, ${llms.type || 'no type'}: a short plain-text summary of the product and key pages for AI assistants`);
+}
+const homeRes = await get(`${BASE}/`, 'follow');
+const orgBlock = (homeRes.body.match(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi) ?? [])
+  .map((s) => s.replace(/^<script[^>]*>|<\/script>$/gi, ''))
+  .flatMap((json) => {
+    try {
+      const j = JSON.parse(json);
+      return [j, ...(Array.isArray(j['@graph']) ? j['@graph'] : [])];
+    } catch {
+      return [];
+    }
+  })
+  .find((n) => n && n['@type'] === 'Organization');
+ai.organization = orgBlock
+  ? { name: orgBlock.name, alternateName: orgBlock.alternateName ?? null, description: Boolean(orgBlock.description), sameAs: orgBlock.sameAs ?? [] }
+  : null;
+if (!orgBlock) issue('medium', '/', 'ai_no_organization', 'no Organization JSON-LD on the home page, so assistants cannot tie the brand to one company');
+else {
+  if (!orgBlock.description) issue('medium', '/', 'ai_organization_no_description', 'Organization JSON-LD has no description');
+  if ((orgBlock.sameAs ?? []).length < 3) {
+    issue('low', '/', 'ai_few_profiles', `Organization sameAs lists ${(orgBlock.sameAs ?? []).length} profile(s); add directory and social profiles as they go live (KHATARIO_PROFILE_URLS)`);
+  }
+}
+
 // PageSpeed Insights (mobile)
 const psi = [];
 if (!args.includes('--no-psi')) {
@@ -280,7 +357,7 @@ issues.sort((a, b) => order[a.severity] - order[b.severity] || a.code.localeComp
 const today = new Date().toISOString().slice(0, 10);
 const outDir = path.resolve('docs/seo/audits');
 fs.mkdirSync(outDir, { recursive: true });
-const report = { generatedAt: new Date().toISOString(), base: BASE, sitemapUrls, pages, psi, issues };
+const report = { generatedAt: new Date().toISOString(), base: BASE, sitemapUrls, pages, psi, ai, issues };
 fs.writeFileSync(path.join(outDir, `${today}.json`), JSON.stringify(report, null, 2));
 
 const count = (s) => issues.filter((i) => i.severity === s).length;
@@ -294,6 +371,15 @@ const md = [
   '| Page | Perf | SEO | A11y | BP | LCP | CLS | TBT |',
   '|---|---|---|---|---|---|---|---|',
   ...psi.map((r) => r.error ? `| ${r.page} | error: ${r.error} |||||||` : `| ${r.page} | ${r.performance} | ${r.seo} | ${r.accessibility} | ${r.bestPractices} | ${r.lcp} | ${r.cls} | ${r.tbt} |`),
+  '',
+  '## AI visibility',
+  '',
+  `llms.txt: ${ai.llmsTxt.status === 200 && /text\/(plain|markdown)/.test(ai.llmsTxt.type) ? `present (${ai.llmsTxt.bytes} bytes)` : `missing (HTTP ${ai.llmsTxt.status}, ${ai.llmsTxt.type || 'no type'})`}. ` +
+    `Organization JSON-LD: ${ai.organization ? `${ai.organization.name}, ${ai.organization.sameAs.length} profile link(s), description ${ai.organization.description ? 'yes' : 'no'}` : 'missing'}.`,
+  '',
+  '| Bot | Kind | Used for | robots.txt | Live fetch of / |',
+  '|---|---|---|---|---|',
+  ...ai.bots.map((b) => `| ${b.agent} | ${b.kind} | ${b.use} | ${b.robotsBlocked ? 'blocked' : 'allowed'} | ${b.live ?? 'not checked'} |`),
   '',
   '## Issues',
   '',

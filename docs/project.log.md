@@ -2173,3 +2173,9 @@ Append only. Newest entry at the bottom. Format and rules: [brain.md](brain.md).
 - **Fix:** `scripts/seo/blog-draft.mjs` (`list`, `check`, `save`) reads the key itself and checks word count, links and title lengths; `docs/seo/AGENT_PLAYBOOK.md` and the writer task prompt now use it and forbid curl-with-key and `node -e`. Checked here: `list` and `save` work against production.
 - **Recovered:** the 11-27 article "How to Send a GST Invoice on WhatsApp" (1,974 words) from that run's scratchpad, saved as a draft (id 287c70bd-d98b-436e-9ca4-952d95dacd43) for the owner to publish from /admin/blog.
 - **Open:** the Mon 11-30 run is the first unattended test. E-invoicing is built on `main` but `knowledge/` still says it is not available; the IndiaMART spec and the SoftwareSuggest Business plan line mention e-Invoice and should match what is live.
+
+## 2026-11-29: AI visibility in the weekly SEO audit
+- **Why:** owner asked whether to install third-party SEO/GEO skills; two of the four duplicate our scripts, so the AI-visibility part was added to our own audit instead.
+- **Shipped (uncommitted):** `scripts/seo/site-audit.mjs` checks 8 AI answer bots and 6 training bots against robots.txt, fetches the home page with each answer bot's name, checks `/llms.txt` and the home Organization JSON-LD (description, profile links), and adds an "AI visibility" section to the report. `docs/seo/AGENT_PLAYBOOK.md` Job 3 steps 5–6: report these, and every 4th Sunday search four buyer queries to see whether Khatario or competitors are named.
+- **First result:** PerplexityBot gets HTTP 403 from Cloudflare while other bot names get 200; training bots are blocked by Cloudflare's managed robots.txt; no `/llms.txt`; 0 profile links live until `c84290b9` is deployed.
+- **Open (owner):** decide on Cloudflare's AI crawler settings (unblock PerplexityBot at least); add an `llms.txt`; set a PageSpeed key.

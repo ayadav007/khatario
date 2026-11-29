@@ -53,6 +53,8 @@ Site: https://khatario.com. Product: GST billing, stock, udhaar (credit) trackin
 2. Fix every high and medium issue that is inside the allowed files, then low issues if time allows. Typecheck, commit.
 3. Issues outside the allowed files, or needing the owner (server, nginx, content only they can provide): list them in the audit report under "Owner actions".
 4. Every 4th Sunday also review: structured data on new page types, internal linking between articles and solution pages, and whether new shop-type landing pages from the plan should be built next (build at most one per run, then add it to `app/sitemap.ts`).
+5. AI visibility (every run): read the audit's "AI visibility" section. An answer bot blocked in robots.txt is a high issue for the owner (Cloudflare manages robots.txt). Training bots blocked, a 403 at the edge, a missing `llms.txt` or fewer than 3 profile links in the Organization JSON-LD go under "Owner actions"; do not change Cloudflare yourself.
+6. AI answers (every 4th Sunday, with step 4): web-search these and note whether Khatario is named or linked, and which competitors are: "best GST billing app for kirana shop", "free GST billing software India", "billing app with WhatsApp invoice", "Khatario". Record a one-line result per query in the STATE.md status entry so the trend is visible month to month. Search results are a proxy: ChatGPT search and Copilot draw on Bing, AI Overviews on Google.
 
 ## Writing quality bar
 Helpful, specific, accurate; written for a shop owner, not for search engines. No keyword stuffing, no filler intros, no "In today's fast-paced world". Short paragraphs. Every article must teach something a reader can do today.
