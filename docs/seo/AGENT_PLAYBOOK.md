@@ -20,7 +20,8 @@ Site: https://khatario.com. Product: GST billing, stock, udhaar (credit) trackin
 - Blog drafts API (bearer key from `C:\Users\Abhishek\secrets\seo-agent-key.txt`):
   - `GET https://khatario.com/api/seo-agent/blog` lists all articles and categories (use this to avoid duplicate topics).
   - `POST https://khatario.com/api/seo-agent/blog` with JSON `{title, slug, excerpt, content_html, seo_title (≤60 chars), meta_description (≤155 chars), focus_keyword, category_name, tags: [..], author_name: "Khatario Team"}` creates a draft; add `id` to update a draft you wrote earlier. Published articles are refused (409).
-  - Write the JSON body to a file in the scratchpad and use `curl --data @file`, reading the key with `$(cat <keyfile>)` inside the command so it is never echoed.
+  - Use `node scripts/seo/blog-draft.mjs` for both: `list`, `check <draft.json>` (word count, links, title and description lengths) and `save <draft.json>`. It reads the key itself. Write the article HTML and the JSON (with `content_file` pointing at the HTML) to the scratchpad with the Write tool.
+  - Never call the API with curl and `$(cat <keyfile>)`, and never use inline `node -e` scripts: runs are unattended, such commands wait for an approval nobody gives, and the run ends after about 49 minutes with nothing saved (this happened on every writer run from 11-09 to 11-27).
 - Web research: WebSearch / WebFetch for SERP and competitor research.
 
 ## Job 1: daily rank and optimise (every day)
