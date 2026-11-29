@@ -24,7 +24,8 @@ const MAX = Number(arg('max', '300'));
 const PSI_PAGES = ['/', '/solution/accounting', '/solution/inventory', '/blog'];
 const UA = 'Mozilla/5.0 (compatible; KhatarioSEOAudit/1.0; +https://khatario.com)';
 // App screens and token links are not meant for search; skip them like robots.txt does.
-const SKIP = /^\/(api|admin|i|r|track|pay|print|offline|_next|dashboard|invoices|items|purchases|settings|customers|reports)(\/|$)/;
+// /cdn-cgi/ is Cloudflare's own path: its email-protection link 404s without the page's script and is not a broken link.
+const SKIP = /^\/(cdn-cgi|api|admin|i|r|track|pay|print|offline|_next|dashboard|invoices|items|purchases|settings|customers|reports)(\/|$)/;
 
 const decode = (s) =>
   s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');

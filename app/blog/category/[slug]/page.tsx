@@ -10,14 +10,14 @@ export const dynamic = 'force-dynamic';
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const category = await getCategoryBySlug(params.slug).catch(() => null);
   if (!category) return { title: 'Blog', robots: { index: false, follow: false } };
-  const title = `${category.name} — Blog`;
-  const description = `Articles in ${category.name}.`;
+  const title = `${category.name} Articles for Indian Shops / Khatario Blog`;
+  const description = `${category.name} articles from the Khatario blog: practical steps, examples and tips for Indian shop owners.`;
   const url = `${publicSiteUrl()}/blog/category/${category.slug}`;
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, type: 'website' },
+    openGraph: { title, description, url, type: 'website', siteName: 'Khatario', images: ['/opengraph-image'] },
   };
 }
 

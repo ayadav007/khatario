@@ -17,7 +17,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = post.meta_description || post.excerpt || undefined;
   const url = post.canonical_url || `${publicSiteUrl()}${articlePublicPath(post.slug)}`;
   const image = post.og_media?.url || post.featured_media?.url;
-  const images = image ? [{ url: absoluteUrl(image), alt: post.og_media?.alt_text || post.featured_media?.alt_text || title }] : undefined;
+  // An article with no picture still gets the site's default share image, so shared links show a card.
+  const images = [
+    image
+      ? { url: absoluteUrl(image), alt: post.og_media?.alt_text || post.featured_media?.alt_text || title }
+      : { url: absoluteUrl('/opengraph-image'), alt: title },
+  ];
   return {
     title: { absolute: title },
     description,
@@ -34,10 +39,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images,
     },
     twitter: {
-      card: images ? 'summary_large_image' : 'summary',
+      card: 'summary_large_image',
       title,
       description,
-      images: images?.map((item) => item.url),
+      images: images.map((item) => item.url),
     },
     keywords: post.focus_keyword ? [post.focus_keyword] : undefined,
   };

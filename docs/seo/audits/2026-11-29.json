@@ -1,0 +1,1337 @@
+{
+  "generatedAt": "2026-11-29T04:37:58.737Z",
+  "base": "https://khatario.com",
+  "sitemapUrls": [
+    "https://khatario.com",
+    "https://khatario.com/about",
+    "https://khatario.com/blog",
+    "https://khatario.com/guides",
+    "https://khatario.com/themes",
+    "https://khatario.com/privacy",
+    "https://khatario.com/terms",
+    "https://khatario.com/book-demo",
+    "https://khatario.com/solution/accounting",
+    "https://khatario.com/solution/inventory",
+    "https://khatario.com/contact",
+    "https://khatario.com/pricing",
+    "https://khatario.com/refund-policy",
+    "https://khatario.com/security",
+    "https://khatario.com/themes/studio",
+    "https://khatario.com/themes/quick",
+    "https://khatario.com/themes/premium-grocery",
+    "https://khatario.com/themes/khatario",
+    "https://khatario.com/themes/heritage-couture",
+    "https://khatario.com/themes/drop-culture",
+    "https://khatario.com/themes/bazaar-bright",
+    "https://khatario.com/blog/gst-bill-kaise-banaye-mobile-se"
+  ],
+  "pages": [
+    {
+      "url": "https://khatario.com",
+      "status": 200,
+      "ms": 111,
+      "finalUrl": "https://khatario.com",
+      "redirects": 0,
+      "title": "Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops",
+      "description": "Make GST-ready bills in under a minute, share them on WhatsApp, track who owes you, manage stock and file GSTR reports. Free to start, works on phone and computer.",
+      "robots": "",
+      "canonical": "https://khatario.com",
+      "h1": 1,
+      "jsonLd": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "FAQPage"
+      ],
+      "og": {
+        "title": "Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 3135,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/about",
+      "status": 200,
+      "ms": 46,
+      "finalUrl": "https://khatario.com/about",
+      "redirects": 0,
+      "title": "About Khatario | GST Billing App for Indian Shops",
+      "description": "Khatario is a GST billing app made in India for shops and small businesses: GST bills on WhatsApp, stock, udhaar, accounting and an online store. Free to start.",
+      "robots": "",
+      "canonical": "https://khatario.com/about",
+      "h1": 1,
+      "jsonLd": [
+        "Organization",
+        "AboutPage"
+      ],
+      "og": {
+        "title": "About Khatario | GST Billing App for Indian Shops - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 304,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/blog",
+      "status": 200,
+      "ms": 45,
+      "finalUrl": "https://khatario.com/blog",
+      "redirects": 0,
+      "title": "Khatario Blog: GST, Billing & Shop Business Tips",
+      "description": "Practical articles for Indian shop owners on GST billing, returns, stock, udhaar, WhatsApp invoices and growing a small business.",
+      "robots": "",
+      "canonical": "https://khatario.com/blog",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario Blog: GST, Billing & Shop Business Tips - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 181,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/guides",
+      "status": 200,
+      "ms": 108,
+      "finalUrl": "https://khatario.com/guides",
+      "redirects": 0,
+      "title": "Khatario Guides: GST Billing, Stock & Accounts How-tos",
+      "description": "Step-by-step Khatario guides for GST billing, WhatsApp invoices, stock, purchases, accounts and GST returns. Free to read, no sign-in required.",
+      "robots": "",
+      "canonical": "https://khatario.com/guides",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 1033,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/themes",
+      "status": 200,
+      "ms": 65,
+      "finalUrl": "https://khatario.com/themes",
+      "redirects": 0,
+      "title": "Online store themes for every business | Khatario",
+      "description": "Browse Khatario’s online store themes for grocery, fashion, jewellery, electronics and more. See each one live on computer and phone, then apply it to your store.",
+      "robots": "",
+      "canonical": "https://khatario.com/themes",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 263,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/privacy",
+      "status": 200,
+      "ms": 54,
+      "finalUrl": "https://khatario.com/privacy",
+      "redirects": 0,
+      "title": "Privacy Policy | Khatario",
+      "description": "What data Khatario collects from shops and their customers, why, who it is shared with and how to ask for it to be corrected or deleted.",
+      "robots": "",
+      "canonical": "https://khatario.com/privacy",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Privacy Policy | Khatario - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 1305,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/terms",
+      "status": 200,
+      "ms": 60,
+      "finalUrl": "https://khatario.com/terms",
+      "redirects": 0,
+      "title": "Terms of Service | Khatario",
+      "description": "The terms for using Khatario: your account, plans and payments, acceptable use, your data and our responsibilities.",
+      "robots": "",
+      "canonical": "https://khatario.com/terms",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Terms of Service | Khatario - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 1070,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/book-demo",
+      "status": 200,
+      "ms": 54,
+      "finalUrl": "https://khatario.com/book-demo",
+      "redirects": 0,
+      "title": "Book a Free Khatario Demo | GST Billing App for Shops",
+      "description": "Pick a time for a free 20-minute walkthrough of Khatario: GST bills, WhatsApp invoices, stock and udhaar tracking for your shop.",
+      "robots": "",
+      "canonical": "https://khatario.com/book-demo",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 185,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/solution/accounting",
+      "status": 200,
+      "ms": 39,
+      "finalUrl": "https://khatario.com/solution/accounting",
+      "redirects": 0,
+      "title": "Simple Accounting Software for Small Businesses | Khatario",
+      "description": "Easy accounting app for Indian small businesses: books update from every bill, GSTR-1, 3B and 2B ready, P&L, balance sheet and WhatsApp reminders. Start free.",
+      "robots": "",
+      "canonical": "https://khatario.com/solution/accounting",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Simple Accounting Software for Small Businesses | Khatario - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 662,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/solution/inventory",
+      "status": 200,
+      "ms": 48,
+      "finalUrl": "https://khatario.com/solution/inventory",
+      "redirects": 0,
+      "title": "Inventory Management Software for Small Business | Khatario",
+      "description": "Stock app for Indian shops and wholesalers: live stock with every bill, batch and expiry, branches, barcodes, low-stock alerts and valuation reports. Start free.",
+      "robots": "",
+      "canonical": "https://khatario.com/solution/inventory",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Inventory Management Software for Small Business | Khatario - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 752,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/contact",
+      "status": 200,
+      "ms": 58,
+      "finalUrl": "https://khatario.com/contact",
+      "redirects": 0,
+      "title": "Contact Khatario | Support, Sales and Grievance Officer",
+      "description": "Reach Khatario support by email or WhatsApp, book a demo, or write to our grievance officer.",
+      "robots": "",
+      "canonical": "https://khatario.com/contact",
+      "h1": 1,
+      "jsonLd": [
+        "Organization",
+        "ContactPage"
+      ],
+      "og": {
+        "title": "Contact Khatario | Support, Sales and Grievance Officer - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 172,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/pricing",
+      "status": 200,
+      "ms": 72,
+      "finalUrl": "https://khatario.com/pricing",
+      "redirects": 0,
+      "title": "Khatario Pricing | Free Plan and Paid Plans for Shops",
+      "description": "See every Khatario plan for billing, staff and WhatsApp marketing. Start on the free plan and pay when the shop grows.",
+      "robots": "",
+      "canonical": "https://khatario.com/pricing",
+      "h1": 1,
+      "jsonLd": [
+        "FAQPage"
+      ],
+      "og": {
+        "title": "Khatario Pricing | Free Plan and Paid Plans for Shops - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 942,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/refund-policy",
+      "status": 200,
+      "ms": 46,
+      "finalUrl": "https://khatario.com/refund-policy",
+      "redirects": 0,
+      "title": "Refund and Cancellation Policy | Khatario",
+      "description": "Full refund within 7 days of your first payment on Khatario. How to cancel a plan, what is not refunded and how long a refund takes.",
+      "robots": "",
+      "canonical": "https://khatario.com/refund-policy",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Refund and Cancellation Policy | Khatario - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 348,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/security",
+      "status": 200,
+      "ms": 30,
+      "finalUrl": "https://khatario.com/security",
+      "redirects": 0,
+      "title": "How Khatario Keeps Your Data Safe",
+      "description": "How Khatario protects your shop's bills, customers and accounts: separate data for every business and data export.",
+      "robots": "",
+      "canonical": "https://khatario.com/security",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "How Khatario Keeps Your Data Safe - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 362,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/themes/studio",
+      "status": 200,
+      "ms": 47,
+      "finalUrl": "https://khatario.com/themes/studio",
+      "redirects": 0,
+      "title": "Studio theme for online stores | Khatario",
+      "description": "A calm, editorial store with a split hero, photo category tiles and roomy product cards. Suits fashion, home and lifestyle brands that sell on looks.",
+      "robots": "",
+      "canonical": "https://khatario.com/themes/studio",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 124,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/themes/quick",
+      "status": 200,
+      "ms": 44,
+      "finalUrl": "https://khatario.com/themes/quick",
+      "redirects": 0,
+      "title": "Quick theme for online stores | Khatario",
+      "description": "Built for orders in minutes: a big search, delivery time up top, category chips and a cart bar that follows the shopper. Made for phones first.",
+      "robots": "",
+      "canonical": "https://khatario.com/themes/quick",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 129,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/themes/premium-grocery",
+      "status": 200,
+      "ms": 47,
+      "finalUrl": "https://khatario.com/themes/premium-grocery",
+      "redirects": 0,
+      "title": "Premium Grocery theme for online stores | Khatario",
+      "description": "A fresh, green supermarket look with a hero card, friendly category tiles and offer rails. Suits kirana stores, supermarkets and fresh produce shops.",
+      "robots": "",
+      "canonical": "https://khatario.com/themes/premium-grocery",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 125,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/themes/khatario",
+      "status": 200,
+      "ms": 32,
+      "finalUrl": "https://khatario.com/themes/khatario",
+      "redirects": 0,
+      "title": "Khatario theme for online stores | Khatario",
+      "description": "A clean, all-round store with a brand header, a picture carousel and bottom tabs on phones. A safe start for electronics, general stores and any shop.",
+      "robots": "",
+      "canonical": "https://khatario.com/themes/khatario",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 115,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/themes/heritage-couture",
+      "status": 200,
+      "ms": 31,
+      "finalUrl": "https://khatario.com/themes/heritage-couture",
+      "redirects": 0,
+      "title": "Heritage Couture theme for online stores | Khatario",
+      "description": "An ivory, crimson and gold boutique with serif headings, a photo collage, shop-the-look and royal product cards. Made for jewellery, bridal and couture stores. Comes with sample pictures to replace with yours.",
+      "robots": "",
+      "canonical": "https://khatario.com/themes/heritage-couture",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 138,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/themes/drop-culture",
+      "status": 200,
+      "ms": 32,
+      "finalUrl": "https://khatario.com/themes/drop-culture",
+      "redirects": 0,
+      "title": "Drop Culture theme for online stores | Khatario",
+      "description": "A near-black streetwear store with acid lime accents, loud caps headings and size-first product cards. Built for limited drops, with a countdown in the hero, low-stock notes per size and a delivery check by pincode. Comes with sample pictures to replace with yours.",
+      "robots": "",
+      "canonical": "https://khatario.com/themes/drop-culture",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 155,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/themes/bazaar-bright",
+      "status": 200,
+      "ms": 50,
+      "finalUrl": "https://khatario.com/themes/bazaar-bright",
+      "redirects": 0,
+      "title": "Bazaar Bright theme for online stores | Khatario",
+      "description": "A saffron and navy supermarket for kirana shops. Every card shows its pack sizes and the price per kg or litre, regular customers get a Buy again row, and a badge says whether the shop is open. The cart can show how much more buys free delivery and send the order on WhatsApp. Comes with sample pictures to replace with yours.",
+      "robots": "",
+      "canonical": "https://khatario.com/themes/bazaar-bright",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 184,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/blog/gst-bill-kaise-banaye-mobile-se",
+      "status": 200,
+      "ms": 39,
+      "finalUrl": "https://khatario.com/blog/gst-bill-kaise-banaye-mobile-se",
+      "redirects": 0,
+      "title": "GST Bill Kaise Banaye Mobile Se: Step by Step Guide",
+      "description": "GST bill kaise banaye mobile se? GSTIN setup, HSN, CGST/SGST ka hisaab, ₹200 ka rule aur WhatsApp par bill bhejna, ek chhoti dukan ke example ke saath.",
+      "robots": "index, follow",
+      "canonical": "https://khatario.com/blog/gst-bill-kaise-banaye-mobile-se",
+      "h1": 1,
+      "jsonLd": [
+        "BlogPosting"
+      ],
+      "og": {
+        "title": "GST Bill Kaise Banaye Mobile Se: Step by Step Guide - Khatario",
+        "image": null
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 2067,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/login",
+      "status": 200,
+      "ms": 30,
+      "finalUrl": "https://khatario.com/login",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/signup?product=billing",
+      "status": 200,
+      "ms": 53,
+      "finalUrl": "https://khatario.com/signup?product=billing",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/?product=connect",
+      "status": 200,
+      "ms": 63,
+      "finalUrl": "https://khatario.com/?product=connect",
+      "redirects": 0,
+      "title": "Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops",
+      "description": "Make GST-ready bills in under a minute, share them on WhatsApp, track who owes you, manage stock and file GSTR reports. Free to start, works on phone and computer.",
+      "robots": "",
+      "canonical": "https://khatario.com",
+      "h1": 1,
+      "jsonLd": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "FAQPage"
+      ],
+      "og": {
+        "title": "Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 2719,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/?product=hr",
+      "status": 200,
+      "ms": 52,
+      "finalUrl": "https://khatario.com/?product=hr",
+      "redirects": 0,
+      "title": "Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops",
+      "description": "Make GST-ready bills in under a minute, share them on WhatsApp, track who owes you, manage stock and file GSTR reports. Free to start, works on phone and computer.",
+      "robots": "",
+      "canonical": "https://khatario.com",
+      "h1": 1,
+      "jsonLd": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "FAQPage"
+      ],
+      "og": {
+        "title": "Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 2827,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/partners",
+      "status": 200,
+      "ms": 68,
+      "finalUrl": "https://khatario.com/partners/login?redirect=%2Fpartners",
+      "redirects": 1,
+      "title": "Khatario Partners - Khatario",
+      "description": "GST billing, stock, payments and WhatsApp invoices for Indian small businesses.",
+      "robots": "",
+      "canonical": "",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 12
+    },
+    {
+      "url": "https://khatario.com/signup",
+      "status": 200,
+      "ms": 39,
+      "finalUrl": "https://khatario.com/signup",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/blog/category/gst-billing",
+      "status": 200,
+      "ms": 48,
+      "finalUrl": "https://khatario.com/blog/category/gst-billing",
+      "redirects": 0,
+      "title": "GST Billing — Blog - Khatario",
+      "description": "Articles in GST Billing.",
+      "robots": "",
+      "canonical": "https://khatario.com/blog/category/gst-billing",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "GST Billing — Blog - Khatario",
+        "image": null
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 160,
+      "consolidated": false
+    },
+    {
+      "url": "https://khatario.com/signup?next=/settings/online-store/themes/apply/studio",
+      "status": 200,
+      "ms": 41,
+      "finalUrl": "https://khatario.com/signup?next=/settings/online-store/themes/apply/studio",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?next=/settings/online-store/themes/apply/quick",
+      "status": 200,
+      "ms": 29,
+      "finalUrl": "https://khatario.com/signup?next=/settings/online-store/themes/apply/quick",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?next=/settings/online-store/themes/apply/premium-grocery",
+      "status": 200,
+      "ms": 46,
+      "finalUrl": "https://khatario.com/signup?next=/settings/online-store/themes/apply/premium-grocery",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?next=/settings/online-store/themes/apply/khatario",
+      "status": 200,
+      "ms": 38,
+      "finalUrl": "https://khatario.com/signup?next=/settings/online-store/themes/apply/khatario",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?next=/settings/online-store/themes/apply/heritage-couture",
+      "status": 200,
+      "ms": 33,
+      "finalUrl": "https://khatario.com/signup?next=/settings/online-store/themes/apply/heritage-couture",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?next=/settings/online-store/themes/apply/drop-culture",
+      "status": 200,
+      "ms": 42,
+      "finalUrl": "https://khatario.com/signup?next=/settings/online-store/themes/apply/drop-culture",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?next=/settings/online-store/themes/apply/bazaar-bright",
+      "status": 200,
+      "ms": 51,
+      "finalUrl": "https://khatario.com/signup?next=/settings/online-store/themes/apply/bazaar-bright",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?next=/settings/online-store/themes/apply/blank",
+      "status": 200,
+      "ms": 40,
+      "finalUrl": "https://khatario.com/signup?next=/settings/online-store/themes/apply/blank",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 220,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/blog?tag=gst-bill",
+      "status": 200,
+      "ms": 33,
+      "finalUrl": "https://khatario.com/blog?tag=gst-bill",
+      "redirects": 0,
+      "title": "Khatario Blog: GST, Billing & Shop Business Tips",
+      "description": "Practical articles for Indian shop owners on GST billing, returns, stock, udhaar, WhatsApp invoices and growing a small business.",
+      "robots": "",
+      "canonical": "https://khatario.com/blog",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario Blog: GST, Billing & Shop Business Tips - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 181,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/blog?tag=gst-invoice",
+      "status": 200,
+      "ms": 32,
+      "finalUrl": "https://khatario.com/blog?tag=gst-invoice",
+      "redirects": 0,
+      "title": "Khatario Blog: GST, Billing & Shop Business Tips",
+      "description": "Practical articles for Indian shop owners on GST billing, returns, stock, udhaar, WhatsApp invoices and growing a small business.",
+      "robots": "",
+      "canonical": "https://khatario.com/blog",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario Blog: GST, Billing & Shop Business Tips - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 181,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/blog?tag=hinglish",
+      "status": 200,
+      "ms": 33,
+      "finalUrl": "https://khatario.com/blog?tag=hinglish",
+      "redirects": 0,
+      "title": "Khatario Blog: GST, Billing & Shop Business Tips",
+      "description": "Practical articles for Indian shop owners on GST billing, returns, stock, udhaar, WhatsApp invoices and growing a small business.",
+      "robots": "",
+      "canonical": "https://khatario.com/blog",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario Blog: GST, Billing & Shop Business Tips - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 181,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/blog?tag=mobile-billing",
+      "status": 200,
+      "ms": 38,
+      "finalUrl": "https://khatario.com/blog?tag=mobile-billing",
+      "redirects": 0,
+      "title": "Khatario Blog: GST, Billing & Shop Business Tips",
+      "description": "Practical articles for Indian shop owners on GST billing, returns, stock, udhaar, WhatsApp invoices and growing a small business.",
+      "robots": "",
+      "canonical": "https://khatario.com/blog",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario Blog: GST, Billing & Shop Business Tips - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 181,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/blog?tag=tax-invoice",
+      "status": 200,
+      "ms": 34,
+      "finalUrl": "https://khatario.com/blog?tag=tax-invoice",
+      "redirects": 0,
+      "title": "Khatario Blog: GST, Billing & Shop Business Tips",
+      "description": "Practical articles for Indian shop owners on GST billing, returns, stock, udhaar, WhatsApp invoices and growing a small business.",
+      "robots": "",
+      "canonical": "https://khatario.com/blog",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario Blog: GST, Billing & Shop Business Tips - Khatario",
+        "image": "https://khatario.com/opengraph-image"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 181,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/?product=billing",
+      "status": 200,
+      "ms": 77,
+      "finalUrl": "https://khatario.com/?product=billing",
+      "redirects": 0,
+      "title": "Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops",
+      "description": "Make GST-ready bills in under a minute, share them on WhatsApp, track who owes you, manage stock and file GSTR reports. Free to start, works on phone and computer.",
+      "robots": "",
+      "canonical": "https://khatario.com",
+      "h1": 1,
+      "jsonLd": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "FAQPage"
+      ],
+      "og": {
+        "title": "Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 3135,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?product=connect",
+      "status": 200,
+      "ms": 44,
+      "finalUrl": "https://khatario.com/signup?product=connect",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 207,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/signup?product=hr",
+      "status": 200,
+      "ms": 45,
+      "finalUrl": "https://khatario.com/signup?product=hr",
+      "redirects": 0,
+      "title": "Sign Up Free | Khatario GST Billing & Stock App",
+      "description": "Create your free Khatario account and make your first GST bill in minutes. Works on phone and computer, no card needed.",
+      "robots": "",
+      "canonical": "https://khatario.com/signup",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 199,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fstudio",
+      "status": 200,
+      "ms": 30,
+      "finalUrl": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fstudio",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fquick",
+      "status": 200,
+      "ms": 33,
+      "finalUrl": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fquick",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fpremium-grocery",
+      "status": 200,
+      "ms": 28,
+      "finalUrl": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fpremium-grocery",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fkhatario",
+      "status": 200,
+      "ms": 39,
+      "finalUrl": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fkhatario",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fheritage-couture",
+      "status": 200,
+      "ms": 32,
+      "finalUrl": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fheritage-couture",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fdrop-culture",
+      "status": 200,
+      "ms": 41,
+      "finalUrl": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fdrop-culture",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fbazaar-bright",
+      "status": 200,
+      "ms": 41,
+      "finalUrl": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fbazaar-bright",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": true
+    },
+    {
+      "url": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fblank",
+      "status": 200,
+      "ms": 33,
+      "finalUrl": "https://khatario.com/login?redirect=%2Fsettings%2Fonline-store%2Fthemes%2Fapply%2Fblank",
+      "redirects": 0,
+      "title": "Log In | Khatario",
+      "description": "Log in to Khatario to make GST bills, share invoices on WhatsApp and manage stock.",
+      "robots": "noindex, follow",
+      "canonical": "https://khatario.com/login",
+      "h1": 1,
+      "jsonLd": [],
+      "og": {
+        "title": "Khatario — GST Billing & Invoicing",
+        "image": "https://khatario.com/opengraph-image?a4052be305211371"
+      },
+      "lang": "en",
+      "imagesNoAlt": 0,
+      "words": 54,
+      "consolidated": true
+    }
+  ],
+  "psi": [],
+  "issues": [
+    {
+      "severity": "low",
+      "url": "/partners",
+      "code": "canonical_missing",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "url": "/themes/heritage-couture",
+      "code": "description_long",
+      "detail": "209 chars"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/drop-culture",
+      "code": "description_long",
+      "detail": "265 chars"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/bazaar-bright",
+      "code": "description_long",
+      "detail": "326 chars"
+    },
+    {
+      "severity": "low",
+      "url": "/blog/category/gst-billing",
+      "code": "description_short",
+      "detail": "Articles in GST Billing."
+    },
+    {
+      "severity": "low",
+      "url": "/partners",
+      "code": "not_in_sitemap",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "url": "/signup",
+      "code": "not_in_sitemap",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "url": "/blog/category/gst-billing",
+      "code": "not_in_sitemap",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "url": "/blog/gst-bill-kaise-banaye-mobile-se",
+      "code": "og_image_missing",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "url": "/blog/category/gst-billing",
+      "code": "og_image_missing",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "url": "/blog",
+      "code": "thin_content",
+      "detail": "181 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes",
+      "code": "thin_content",
+      "detail": "263 words"
+    },
+    {
+      "severity": "low",
+      "url": "/book-demo",
+      "code": "thin_content",
+      "detail": "185 words"
+    },
+    {
+      "severity": "low",
+      "url": "/contact",
+      "code": "thin_content",
+      "detail": "172 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/studio",
+      "code": "thin_content",
+      "detail": "124 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/quick",
+      "code": "thin_content",
+      "detail": "129 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/premium-grocery",
+      "code": "thin_content",
+      "detail": "125 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/khatario",
+      "code": "thin_content",
+      "detail": "115 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/heritage-couture",
+      "code": "thin_content",
+      "detail": "138 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/drop-culture",
+      "code": "thin_content",
+      "detail": "155 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/bazaar-bright",
+      "code": "thin_content",
+      "detail": "184 words"
+    },
+    {
+      "severity": "low",
+      "url": "/partners",
+      "code": "thin_content",
+      "detail": "12 words"
+    },
+    {
+      "severity": "low",
+      "url": "/blog/category/gst-billing",
+      "code": "thin_content",
+      "detail": "160 words"
+    },
+    {
+      "severity": "low",
+      "url": "/themes/khatario",
+      "code": "title_brand_repeated",
+      "detail": "Khatario theme for online stores | Khatario"
+    },
+    {
+      "severity": "low",
+      "url": "/partners",
+      "code": "title_brand_repeated",
+      "detail": "Khatario Partners - Khatario"
+    },
+    {
+      "severity": "low",
+      "url": "/",
+      "code": "title_long",
+      "detail": "68 chars: Khatario Billing App: GST Bills, Stock & WhatsApp Invoices for Shops"
+    },
+    {
+      "severity": "low",
+      "url": "/login",
+      "code": "title_short",
+      "detail": "Log In | Khatario"
+    }
+  ]
+}
