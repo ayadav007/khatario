@@ -252,6 +252,7 @@ function isStaticAsset(pathname: string): boolean {
     pathname === '/admin/sw.js' ||
     pathname === '/admin/pwa-manifest' ||
     pathname === '/robots.txt' ||
+    pathname === '/llms.txt' ||
     pathname === '/sitemap.xml' ||
     pathname.startsWith('/opengraph-image') ||
     pathname.endsWith('.ico') ||

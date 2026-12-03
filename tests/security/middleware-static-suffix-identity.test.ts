@@ -167,6 +167,7 @@ describe('static files still pass, without identity', () => {
     '/favicon.ico',
     '/manifest.json',
     '/robots.txt',
+    '/llms.txt',
     '/theme-demos/heritage/hero.jpg',
     '/sw.js',
   ])('%s passes through and carries no forged identity', async (path) => {
